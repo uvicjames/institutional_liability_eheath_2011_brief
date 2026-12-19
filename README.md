@@ -1,2 +1,2 @@
-# institutional_liability_eheath_2011_brief
-Brief for a law review article looking at institutional liability in the eHealth era.
+# Executive Brief: Institutional Liability in the eHealth Era
+Read the formatted brief at [https://uvicjames.github.io/institutional_liability_eheath_2011_brief/](https://uvicjames.github.io/institutional_liability_eheath_2011_brief/).
