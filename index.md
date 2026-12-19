@@ -14,7 +14,8 @@ title: "Executive Brief: Institutional Liability in the E-Health Era"
   "isBasedOn": {
     "@type": "ScholarlyArticle",
     "name": "Institutional Liability in the E-Health Era",
-    "sameAs": "https://doi.org/10.2139/ssrn.1911991"
+    "sameAs": "https://doi.org/10.2139/ssrn.1911991",
+    "sameAs": "https://digitalcommons.schulichlaw.dal.ca/cjlt/vol9/iss1/11/"
   }
 }
 </script>
@@ -25,7 +26,7 @@ title: "Executive Brief: Institutional Liability in the E-Health Era"
 
 **Authors:** James Bryan Williams and Craig Kuziemsky
 **Published:** *Canadian Journal of Law and Technology*, Vol. 9, Issue 1 (2011)
-** CJLT page:** <https://digitalcommons.schulichlaw.dal.ca/cjlt/vol9/iss1/11/>
+**CJLT page:** <https://digitalcommons.schulichlaw.dal.ca/cjlt/vol9/iss1/11/>
 **SSRN posted:** August 18, 2011 (last revised November 10, 2012)
 **DOI:** [https://doi.org/10.2139/ssrn.1911991](https://doi.org/10.2139/ssrn.1911991)
 **SSRN page:** <https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1911991>
