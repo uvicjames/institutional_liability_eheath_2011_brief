@@ -14,7 +14,6 @@ title: "Executive Brief: Institutional Liability in the E-Health Era"
   "isBasedOn": {
     "@type": "ScholarlyArticle",
     "name": "Institutional Liability in the E-Health Era",
-    "sameAs": "https://doi.org/10.2139/ssrn.1911991",
     "sameAs": "https://digitalcommons.schulichlaw.dal.ca/cjlt/vol9/iss1/11/"
   }
 }
